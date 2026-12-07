@@ -1,4 +1,4 @@
-# Hidden in Plain Features
+# Hidden in Plain Features LUMINAi Challenge 2026
 
 ## Requirements
 
@@ -23,6 +23,13 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
+**conda**
+
+```
+conda create -n <env-name>
+conda activate <env_name> 
+```
+
 ### 2. Upgrade pip
 
 ```bash
@@ -31,14 +38,12 @@ python -m pip install --upgrade pip
 
 ### 3. Install PyTorch
 
-PyTorch has different builds for CPU and GPU (CUDA). For a CPU-only install:
+PyTorch CPU-only install (we don't need a GPU):
 
 ```bash
 pip install torch
 ```
 
-For a GPU build, pick the command for your OS and CUDA version at
-<https://pytorch.org/get-started/locally/>.
 
 ### 4. Install the other packages
 
